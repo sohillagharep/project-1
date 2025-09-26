@@ -1,0 +1,1168 @@
+:root {
+    --main-color : #e27614 ;
+    --sec-color: #1b2335; 
+    --body-color: #0f172a ;
+    --button-color: #e27614 ;
+    --white-color: #fff;
+    --dark-color: #000 ;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body{
+    background-color: var(--body-color);
+    font-family: "Prompt", sans-serif;
+}
+
+header .container1{
+    background-color: var(--main-color);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15%;
+    height: 70px;
+    color: var(--white-color);
+
+    
+    
+}
+.container1 .left{
+    display: flex;
+
+}
+
+.container1 .left div{
+    margin: 0 10px;
+}
+
+.container1 .right{
+    display: flex;
+}
+.container1 .right div{
+    margin: 0 10px;
+}
+
+
+
+nav{
+    background-color: var(--sec-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--white-color);
+    margin: 0 15%;
+    padding: 0 30px;
+    margin-top: -50px;
+    border-radius: 5px;
+}
+
+nav div ul{
+    display: flex;
+    list-style: none;
+    position: relative;
+}
+nav div ul li{
+    margin: 10px;
+    padding: 30px 0;
+}
+nav div ul li a{
+    color: var(--white-color);
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.5s;
+}
+nav div ul li i{
+    font-size: 8px;
+}
+
+
+nav div ul :hover > a{
+    color: var(--main-color);
+}
+
+nav div ul .home .dropdown div{
+    padding: 10px 0;
+    transition: 0.5s;
+}
+
+nav div ul li .dropdown{
+    position: absolute;
+    background-color: #22304f;
+    padding: 30px 40px;
+    line-height: 30px;
+    width: 100px;
+    top: 100%;
+    transform-origin: top;
+    transform: scaley(0);
+    transition: 0.5s;
+    opacity: 0;
+}
+nav div ul li:hover .dropdown{
+    transform: scaley(1);
+    opacity: 1;
+}
+nav div ul li .dropdown div{
+    transform: 0.5s;
+    
+}
+nav div ul li .dropdown div:hover{
+    transform: translateX(10px);
+}
+
+
+
+nav .icon1{
+    display: flex;
+    align-items: center;
+    
+}
+nav .icon1 i{
+    font-size: 20px;
+    margin: 0 50px;
+    color: var(--main-color);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+
+
+nav .icon1 div{
+    width: 50px;
+    height: 50px;
+    background-color: var(--main-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    transition-duration: 0.5s ;
+    cursor: pointer;
+    
+}
+
+
+nav .icon1 div span{
+    width: 50%;
+    height: 1px;
+    background-color: #fff;
+    transition-duration: 0.5s;
+    
+
+}
+
+
+nav .icon1 div :nth-child(2){
+    width: 25%;
+}
+nav .icon1 div:hover :nth-child(2){
+    width: 50%;
+
+    
+}
+nav .icon1 div:hover :nth-child(3){
+    width: 25%;
+
+    
+}
+nav .icon1 div:hover :nth-child(1){
+    width: 25%;
+
+    
+}
+
+
+
+/* .mobile-menu{
+        position: fixed;
+        height: 100vh;
+        width: 400px;
+        color: #fff;
+        right: 0;
+        bottom: 0;
+        background-color: #22304f;
+
+    }
+    .mobile-menu .logo{}
+    .mobile-menu .logo img{}
+    .mobile-menu .logo div{}
+    .mobile-menu .logo div i{}
+    
+    .mobile-menu .list{}
+    .mobile-menu .list div{}
+    .mobile-menu .list div a{}
+    .mobile-menu .list div a span{}
+    .mobile-menu .list div a i{}
+
+    .mobile-menu .contactus{}
+    .mobile-menu .contactus b{}
+    .mobile-menu .contactus .con{}
+    .mobile-menu .contactus .con div{}
+    .mobile-menu .contactus .con div i{}
+    .mobile-menu .contactus .con div span{}
+
+    .mobile-menu .icons{}
+    .mobile-menu .icons i{} */
+
+.header3{
+    padding: 110px 15%;
+    display: grid;
+    grid-template-columns: 59% 41%;
+    color: var(--white-color);
+}
+@media (max-width : 1200px) {
+    
+    
+    header .container1{
+        display: none;
+    }
+
+    nav{
+        margin: 0;
+        padding: 20px 0;
+    }
+
+    nav div ul{
+        display: none;
+
+    }
+}
+
+@media (max-width : 1000px) {
+    .header3 {
+        grid-template-columns: 1fr;
+    }
+    
+}
+.header3 h1{
+    font-size: 90px;
+}
+.header3 div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.header3 div p{
+    font-size: 20px;
+}
+.btn{
+    color: var(--white-color);
+    padding: 21px;
+    width: 140px;
+    background-color: var(--button-color);
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.btn:hover{
+    background-color: var(--body-color);
+    border: none;
+    border: var(--main-color) solid 3px;
+    
+
+}
+
+
+
+.gallery .container{
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr );
+    gap: 20px;
+    padding: 70px;
+}
+
+.gallery .container img{
+    width: 100%;
+}
+
+@media (max-width:1000px) {
+    .gallery .container{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+}
+
+@media (max-width: 800px) {
+    .gallery .container{
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+
+.moments{
+    margin: 70px 15%;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.moments p{
+    text-align: center;
+    color: var(--white-color);
+    font-size: 70px;
+}
+.moments .container{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+}
+
+@media (max-width:1000px) {
+    
+    .moments .container{
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+.moments .container .card{
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 15px;
+}
+.moments .container .card div{
+    overflow: hidden;
+}
+
+
+.moments .container .card div img{
+    transition: 0.5s;
+    filter: brightness(0.5);
+
+}
+.moments .container .card div:hover img{
+    filter: brightness(1.1);
+    transform: scale(1.1);
+
+}
+
+
+.cima .cinma{
+    background-color: var(--main-color);
+    display: flex;
+    padding: 70px 15%;
+    justify-content: space-between;
+    
+
+}
+
+
+@media (max-width: 1000px) {
+    .cima .cinma{
+        flex-direction: column;
+        align-items: center;
+    }
+    
+}
+
+.movie{
+    margin: 100px 15%;
+    display: grid;
+    grid-template-columns: 4fr 3fr;
+    align-items: center;
+
+}
+
+@media (max-width: 1000px) {
+    .movie{
+        grid-template-columns: 1fr;
+    }
+    
+}
+.movie .left{
+    color: var(--white-color);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.movie .left b{
+    font-size: 70px;
+}
+.movie .left p{
+    font-size: 22px;
+    margin: 30px 0;
+}
+
+.movie .right{
+    position: relative;
+}
+.movie .right .img-con{
+    width: 100%;
+}
+.movie .right .img-con div:nth-child(1) img{
+    width: 100%;
+    z-index: 1;
+}
+.movie .right .img-con div i{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+}
+
+.movie .right .img-con div:nth-child(1){
+    position: relative;
+
+}
+.movie .right .img-con div:nth-child(1)::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: var(--main-color);
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transform: rotate(7deg);
+    transition: 0.4s;
+}
+.movie .right .img-con div:nth-child(1):hover::after{
+    transform: rotate(0deg);
+}
+.movie .right .img-con div:nth-child(2) i{
+    background-color: #fff;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--main-color);
+    font-size: 30px;
+}
+.movie .right .img-con div i::after{
+    content: '';
+    position: absolute;
+    
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    
+    animation: silla 0.4s infinite;
+}
+
+
+@keyframes silla {
+    100%{
+        opacity: 0;
+        transform: scale(1.5);
+    }
+}
+
+.movie .right .counter{
+    position: absolute;
+    left: -10px;
+    bottom: 55px;
+    background-color: #1b2335;
+    display: flex;
+    padding: 15px 30px;
+    border: 1px solid #ffcf1b;
+    color: var(--white-color);
+    animation: sillla 4s ease infinite alternate;
+}
+.movie .right .counter .text{
+    margin-left: 15px;
+}
+.movie .right .counter div b{
+    font-size: 35px;
+}
+@keyframes sillla {
+    100%{
+        left: -20%;
+    }
+}
+
+.movie .right .counter div b::before{
+    content: '0';
+    animation: silllla 10s linear forwards;
+}
+@keyframes silllla {
+    15%{
+        content: '1';
+    }
+    25%{
+        content: '2';
+    }
+    35%{
+        content: '3';
+    }
+    50%{
+        content: '4';
+    }
+    60%{
+        content: '5';
+    }
+    70%{
+        content: '6';
+    }
+    100%{
+        content: '7';
+    }
+    
+}
+
+
+
+.team{
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap: 20px;
+    padding: 0 15%;
+}
+
+
+@media (max-width: 800px) {
+    .team{
+        grid-template-columns: 1fr 1fr;
+    }
+    .team{
+        grid-template-columns: 1fr;
+    }
+    
+    
+}
+
+.team > div{
+    background-color: #1b2335;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.team > div div:first-child{
+    position: relative;
+    z-index: 1;
+}
+.team > div div:first-child::after{
+    content: '';
+    position: absolute;
+
+    background-color: #888;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    left: -10px;
+    top: -10px;
+    z-index: -1;
+    transition: 0.3s;
+}
+
+.team > div:hover div:first-child::after{
+    transform: scale(1.3);
+
+}
+
+.team > div :first-child img{}
+
+.team > div :last-child{
+    color: var(--white-color);
+}
+.team > div :last-child b{
+    font-size: 50px;
+}
+.team > div :last-child p{}
+
+
+.adv{
+    margin-top: 110px;
+    padding: 60px 15px;
+    background-image: url(./images/bg.png) ;
+    background-repeat: no-repeat;
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap: 20px;
+}
+@media (max-width:1000px) {
+    .adv{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+}
+@media (max-width:800px) {
+    .adv{
+        grid-template-columns: 1fr;
+    }
+    
+}
+.adv .card{
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.adv .card::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 0%;
+    background: linear-gradient(to top , var(--main-color) , transparent);
+    left: 0;
+    bottom: 0;
+    opacity: 0;
+    transition: 0.4s;
+
+}
+.adv .card:hover::before{
+    height: 100%;
+    opacity: 1;
+}
+.adv .card div:first-child{
+    overflow: hidden;
+}
+.adv .card div:first-child img{
+    width: 100%;
+}
+.adv .card div:last-child{
+    color: var(--white-color);
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    opacity: 0;
+    transition: 0.4s;
+}
+.adv .card:hover div:last-child{
+    bottom: 40px;
+    opacity: 1;
+}
+.adv .card div:last-child b{
+    font-size: 30px;
+    position: relative;
+
+}
+
+.adv .card div:last-child b::after{
+    content: '';
+    position: absolute;
+
+    width: 0%;
+    transition: 0.6s;
+    background-color: #fff;
+    height: 3px;
+    bottom: -5px;
+    right: 0px;
+}
+.adv .card div:last-child b:hover::after{
+    width: 100%;
+    left: 0;
+}
+.adv .card div:last-child p{}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.leader{
+    display: grid;
+    grid-template-columns: 4fr 3fr;
+    padding: 100px 15%;
+    justify-content: center;
+    align-items: center;
+
+}
+@media (max-width:1000px) {
+    .leader{
+        grid-template-columns: 1fr;
+        gap: 300px;
+    }
+
+    .leader .left .posi .soso img{
+        display: none;
+    }
+
+
+    
+}
+
+.leader .left{
+    width: max-content;
+    margin-top: -200px;
+}
+
+.leader .left .posi{
+    position: relative;
+}
+
+.leader .left .img-con2{
+    position: absolute;
+    top: 33%;
+    left: 50%;
+    width: max-content;
+}
+
+
+.leader .left .img-con2::after{
+    content: '';
+    position: absolute;
+    top: 200px;
+    left: 160px;
+    width: 280px;
+    height: 300px;
+    background-color: #ffc901;
+    z-index: -1;
+}
+
+
+
+
+
+
+
+
+.leader .left .img-con2 div:nth-child(2) i{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate( -50% , 50%);
+    color: var(--main-color);
+
+}
+
+
+
+
+
+.leader .right{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-left: -50px;
+    color: var(--white-color);
+    
+}
+.leader .right h1{
+    font-size: 60px;
+    margin-top: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.admin{
+    color: var(--white-color);
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    margin: auto;
+    padding: 100px 15%;
+    gap: 30px;
+
+
+}
+
+@media (max-width:1000px) {
+    .admin{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+}
+
+@media (max-width:800px) {
+    .admin{
+        grid-template-columns: 1fr;
+    }
+    
+}
+.admin .card{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+
+.admin .card .img-con{
+    overflow: hidden;
+}
+.admin .card .img-con img{
+    transition: 0.5s;
+    width: 100%;
+    filter: brightness(0.5);
+    
+}
+
+
+
+.admin .card:hover .img-con img{
+    transform: scale(1.05);
+    animation: sohila 0.5s ;
+
+}
+@keyframes sohila {
+    10%{
+        filter: brightness(2);
+    }
+    100%{
+        filter: brightness(1);
+    }
+    
+}
+
+
+
+
+
+.admin .card .data{
+    display: flex;
+    gap: 5px;
+}
+.admin .card .data div{}
+.admin .card .data div i{
+    color: var(--main-color);
+}
+.admin .card .data div span{}
+
+
+.admin .card b{
+    font-size: 27PX;
+    background: linear-gradient(#fff) no-repeat;
+    background-size: 0% 1px;
+    background-position: left bottom;
+    transition: 0.5s;
+}
+.admin .card b:hover{
+    background-size: 100% 1px;
+}
+
+.admin .card .more{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+}
+.admin .card .more div{
+    height: 1px;
+    background-color: var(--white-color);
+
+}
+
+
+
+.admin .card .more p{
+    padding: 3PX;
+    transition: 0.5s;
+}
+.admin .card .more p i{
+    color: var(--main-color);
+}
+.admin .card .more:hover p{
+    color: var(--main-color);
+}
+
+.admin .card .more:hover p i{
+    animation: sohilla 0.5s
+}
+@keyframes sohilla {
+    33%{
+        transform: translateX(10px);
+        opacity: 0;
+    }
+
+    66%{
+        transform: translateX(-10px);
+        opacity: 0;
+    }
+
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+    
+}
+
+.cool{
+    height: 30vh;
+    background: url(./images/bg\ \(1\).png) center / cover  , var(--main-color);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width:800px) {
+    .cool .data{
+        flex-direction: column;
+        text-align: start;
+    }
+    
+}
+.cool > img{
+    height: 100%;
+    position: absolute;
+    left: 0 ;
+    top: 0;
+    z-index: 1;
+    width: 600px;
+}
+.cool .data{
+    position: relative;  
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+
+    
+    
+
+
+}
+.cool .data div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.cool .data div i{
+    width: 100px;
+    height: 100px;
+    background-color: #ffc901;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+.cool .data div span{
+    color: var(--white-color);
+    font-size: 30px;
+}
+
+.cool .data button{
+    background-color: #ffcf1b;
+    border: none;
+    color: #000;
+}
+.cool .data button:hover{
+    background-color: transparent;
+    border: 1px solid #ffcf1b;
+    color: var(--white-color);
+    
+}
+
+
+.dhora{
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    padding: 100px 15%;
+}
+
+@media (max-width:1000px) {
+    .dhora{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+}
+@media (max-width:800px) {
+    .dhora{
+        grid-template-columns: 1fr;
+    }
+    
+}
+.dhora .container{
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.dhora .container img{
+    width: 150px;
+}
+.dhora .container .para{
+    
+}
+.dhora .container .para p{
+    color: var(--white-color);
+}
+.dhora .container .icons i{
+    color: var(--main-color);
+    margin: 5px;
+
+    
+}
+
+
+
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: var(--white-color)
+}
+
+
+.container h2{
+    font-size: 30px;
+}
+
+
+.container h2 div{
+    background-color: var(--main-color);
+    width: 27px;
+    height: 2px;
+    position: relative;
+}
+.container h2 div::after{
+    content: '';
+    width: 10px;
+    height: 2px;
+    background-color:var(--white-color);
+    position: absolute;
+    left: 30px;
+}
+
+
+.container .text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.container .text .icons{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
+    
+}
+
+
+.container .space{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+.container .inp input{
+
+    height: 50px;
+    background-color: transparent;
+    border: 1px solid #888;
+    padding-left: 10px;
+    color: #fff;
+
+}
+
+
+
+input::placeholder{
+    color: #fff;
+}
+
+.container .inp{
+    display: flex;
+}
+
+
+.container .inp div {
+    width: 50px;
+    height: 50px;
+    background-color: #e27614;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+
+
+}
+
+
+
+.container .inp div:hover i{
+    animation: soso 0.5s;
+}
+@keyframes soso {
+    33%{
+        transform: translatex(10px);
+        opacity: 0;
+    }
+
+    66%{
+        transform: translateX(-10px);
+        opacity: 0;
+    }
+
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    
+}
+footer .line{
+    background-color: #90949c;
+    height: 1px;
+    width: 75%;
+    margin: auto;
+}
+footer .con{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 15%;
+    color: #90949c;
+}
+
+
+footer .con div:last-child{
+    display: flex;
+    gap: 20px;
+}
+footer .con div:last-child a{
+    color: #90949c;
+    text-decoration: none;
+}
+footer .con div:last-child div{
+    width: 1px;
+    height: 20px;
+    background-color: #90949c;
+    
+}
+@media (max-width:800px) {
+    footer .con{
+
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+}
